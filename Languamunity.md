@@ -6,4 +6,5 @@ Of course, it is important to ask what separates Languamunity from other options
 * It doesn't just quiz you
 on cards from the current set, but also cards from earlier sets. The more recent a past set is in your history, the more likely a card from that set
 is to come up at any given time. As a matter of fact, unless you are in the first few sets of a course, chances are that the majority of cards you see will not be from the current course but from previous ones.
+* It allows you to work in short bursts - thereby optimizing your concentration. After a few minutes of going through flash-cards, Languamunity allows you to finish the current card you are on, and then the session is done. It will show you your score and your status - and then do some housekeeping tasks (to be ready for your next session) before exiting.
 * It's status as FOSS might count for something against at least _some_ of its alternatives.
